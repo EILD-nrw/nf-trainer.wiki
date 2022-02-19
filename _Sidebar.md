@@ -5,6 +5,7 @@
 # Verwendung & Installation
 
 - [[Ohne Installation]]
+- [[Build mit npm]]
 - [[Ilias und Moodle]]
 
 # Technischer Aufbau
