@@ -83,7 +83,7 @@ Die Abbildung der Primärschlüssel auf die zugehörigen Columns wird zunächst 
 
 In der Anwendung wird dies in der Form
 
-** Primärschlüssel 1, Primärschlüssel 2, ... -> Spalte 1, Spalte 2, ... **
+**Primärschlüssel 1, Primärschlüssel 2, ... -> Spalte 1, Spalte 2, ...**
 
 dargestellt (siehe Abbildung)
 
