@@ -5,7 +5,7 @@
 # Verwendung & Installation
 
 - [[Ohne Installation]]
-- [[Ilias & Moodle]]
+- [[Ilias und Moodle]]
 
 # Technischer Aufbau
 
