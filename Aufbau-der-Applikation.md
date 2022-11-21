@@ -14,4 +14,4 @@ Es gibt einen `Components`-Ordner, in welchem alle Komponenten abgelegt wurden.
 
 Diese Komponenten unterteilen sich in die konkreten Seiten des Trainers (`Pages`-Ordner) visuelle Elemente (`UI`-Ordner), sowie den Router der die einzelnen Routen des Trainers verwaltet.
 
-Wichtig ist außerdem die `Tasks.ts`-Datei, da diese alle Aufgaben des Trainers enthält. Wenn sie eigene Aufgaben hinzufügen möchten, finden Sie hierzu genauere Informationen unter [[Struktur der Aufgaben]].
+Wichtig ist außerdem der `\Public\Tasks`-Ordner, da dort alle Aufgaben in einzelnen Dateien abgespeichert sind. Um neue Aufgaben anzulegen gibt es ein vorgefertigtes Template innerhalb des Ordners welches lediglich kopiert werden muss. Sobald eine Aufgabe vorbereitet ist, muss der Name der neuen Aufgabendatei in der Datei `taskSettings.json` im übergeordneten `Public`-Ordner eingetragen werden. Eine nähere Beschreibung der Struktur der Aufgabendatei findet sich in [[Struktur der Aufgaben]].
